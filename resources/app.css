@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Font */
+    --font-sans:
+        "Instrument Sans", ui-sans-serif, system-ui, sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol",
+        "Noto Color Emoji";
+
+    /* Primary: navy yang tenang, tetap kontras untuk keterbacaan */
+    --color-primary-50: #f4f7fb;
+    --color-primary-100: #e6eef5;
+    --color-primary-200: #cddbea;
+    --color-primary-300: #a9c2da;
+    --color-primary-400: #7fa1c4;
+    --color-primary-500: #6085ae;
+    --color-primary-600: #1e3a5f;
+    --color-primary-700: #16304f;
+    --color-primary-800: #122138;
+    --color-primary-900: #0a1120;
+    --color-primary-950: #050912;
+
+    /* Secondary: teal lembut untuk aksen sekunder */
+    --color-secondary-50: #f2f8f7;
+    --color-secondary-100: #d9ece8;
+    --color-secondary-200: #b8ddd6;
+    --color-secondary-300: #8ec8bf;
+    --color-secondary-400: #63b0a5;
+    --color-secondary-500: #47998f;
+    --color-secondary-600: #357a72;
+    --color-secondary-700: #2b615b;
+    --color-secondary-800: #244e49;
+    --color-secondary-900: #1e423e;
+    --color-secondary-950: #0f2422;
+
+    /* Base surface: netral hangat, tidak silau */
+    --color-base-0: #ffffff;
+    --color-base-50: #f7f8fa;
+    --color-base-100: #f1f3f6;
+    --color-base-200: #e3e7ed;
+    --color-base-300: #d2d8e2;
+    --color-base-400: #b8c1cf;
+    --color-base-500: #95a2b6;
+    --color-base-600: #708098;
+    --color-base-700: #586780;
+    --color-base-800: #3f4d63;
+    --color-base-900: #273245;
+
+    /* Text scale: kontras tinggi untuk user dewasa/lansia */
+    --color-text-50: #eef2f6;
+    --color-text-100: #d8e0e8;
+    --color-text-200: #b8c6d3;
+    --color-text-300: #90a3b6;
+    --color-text-400: #6f8399;
+    --color-text-500: #556a82;
+    --color-text-600: #415470;
+    --color-text-700: #33445d;
+    --color-text-800: #223246;
+    --color-text-900: #172435;
+    --color-text-950: #0b1421;
+
+    /* Border scale */
+    --color-border-50: #f1f4f8;
+    --color-border-100: #e3e8ef;
+    --color-border-200: #d3dbe5;
+    --color-border-300: #bec9d7;
+    --color-border-400: #9caabd;
+    --color-border-500: #7a8ca3;
+
+    /* Semantic states */
+    --color-success-50: #eef9f1;
+    --color-success-500: #2f9e57;
+    --color-success-700: #1f7a40;
+
+    --color-warning-50: #fff7e8;
+    --color-warning-500: #b7791f;
+    --color-warning-700: #8c5d18;
+
+    --color-danger-50: #fff1f1;
+    --color-danger-500: #c43d3d;
+    --color-danger-700: #9f2f2f;
+
+    --color-info-50: #eef6ff;
+    --color-info-500: #2f6fb3;
+    --color-info-700: #22568b;
+}
+
+@layer base {
+    html,
+    body {
+        font-family: var(--font-sans);
+    }
+
+    body {
+        background-color: var(--color-base-100);
+        color: var(--color-text-900);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+    }
+
+    ::selection {
+        background-color: var(--color-primary-200);
+        color: var(--color-text-950);
+    }
+}
